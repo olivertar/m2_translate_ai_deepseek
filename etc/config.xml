@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright © Orangecat. All rights reserved.
+ * See LICENSE.txt for license details.
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <orangecat_translateai>
+            <deepseek>
+                <enabled>0</enabled>
+                <model>deepseek-chat</model>
+                <timeout>30</timeout>
+            </deepseek>
+        </orangecat_translateai>
+    </default>
+</config>

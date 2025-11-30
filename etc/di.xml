@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright © Orangecat. All rights reserved.
+ * See LICENSE.txt for license details.
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    
+    <!-- Register DeepSeek translator in the pool -->
+    <type name="Orangecat\TranslateAi\Model\TranslatorPool">
+        <arguments>
+            <argument name="translators" xsi:type="array">
+                <item name="deepseek" xsi:type="object">Orangecat\TranslateAiDeepSeek\Model\Translator</item>
+            </argument>
+        </arguments>
+    </type>
+    
+</config>
